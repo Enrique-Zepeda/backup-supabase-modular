@@ -4,7 +4,7 @@ SET session_replication_role = replica;
 -- PostgreSQL database dump
 --
 
--- \restrict 0UWAls2ZhcrsAKHwgiTsdahGtyV2JG3ZpR6WI3gGon7x9czMCjgkzOuropVgwpF
+-- \restrict OMLu5pmF1DbgPWYky7UoGLnnu9dvbuadoOVInZqLzYTZtHXqsioR8Pf6BT0RMXD
 
 -- Dumped from database version 17.4
 -- Dumped by pg_dump version 17.12
@@ -5545,6 +5545,6 @@ SELECT pg_catalog.setval('"public"."usuarios_id_usuario_seq"', 70, true);
 -- PostgreSQL database dump complete
 --
 
--- \unrestrict 0UWAls2ZhcrsAKHwgiTsdahGtyV2JG3ZpR6WI3gGon7x9czMCjgkzOuropVgwpF
+-- \unrestrict OMLu5pmF1DbgPWYky7UoGLnnu9dvbuadoOVInZqLzYTZtHXqsioR8Pf6BT0RMXD
 
 RESET ALL;
